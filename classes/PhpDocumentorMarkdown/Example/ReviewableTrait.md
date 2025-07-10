@@ -1,35 +1,30 @@
-***
-
 # ReviewableTrait
 
 A trait for reviewable objects.
 
-
+***
 
 * Full name: `\PhpDocumentorMarkdown\Example\ReviewableTrait`
 
+## Constants
 
+| Constant     | Visibility | Type | Value |
+|--------------|------------|------|-------|
+| `REVIEWABLE` | public     |      | true  |
 
 ## Properties
 
-
 ### reviews
-
-
 
 ```php
 public static array $reviews
 ```
 
-
-
 * This property is **static**.
-
 
 ***
 
 ## Methods
-
 
 ### isReviewed
 
@@ -39,18 +34,4 @@ Whether the object has been reviewed.
 public isReviewed(): bool
 ```
 
-
-
-
-
-
-
-
-
-
-
 ***
-
-***
-> Automatically generated from source code comments on 2022-04-24 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
-

@@ -1,21 +1,19 @@
-***
-
 # AbstractProduct
 
 Base class for all products.
 
-
+***
 
 * Full name: `\PhpDocumentorMarkdown\Example\AbstractProduct`
 * This class implements:
-[`\PhpDocumentorMarkdown\Example\ProductInterface`](./ProductInterface.md)
+  [`\PhpDocumentorMarkdown\Example\ProductInterface`](./ProductInterface)
 * This class is an **Abstract class**
 
+**See Also:**
 
-
+* https://example.com
 
 ## Methods
-
 
 ### getTaxRate
 
@@ -25,18 +23,4 @@ Get the tax rate for the product.
 public getTaxRate(): float
 ```
 
-
-
-
-
-
-
-
-
-
-
 ***
-
-
-***
-> Automatically generated from source code comments on 2022-04-24 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)

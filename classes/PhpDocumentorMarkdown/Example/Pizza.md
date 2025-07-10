@@ -1,20 +1,16 @@
-***
-
 # Pizza
 
-A pizza.
+A pizza \| pie's.
 
-
+***
 
 * Full name: `\PhpDocumentorMarkdown\Example\Pizza`
-* Parent class: [`\PhpDocumentorMarkdown\Example\AbstractProduct`](./AbstractProduct.md)
+* Parent class: [`\PhpDocumentorMarkdown\Example\AbstractProduct`](./AbstractProduct)
 * This class implements:
-[`\PhpDocumentorMarkdown\Example\ProductInterface`](./ProductInterface.md), [`\JsonSerializable`](../../JsonSerializable.md)
-
-
+  [`\PhpDocumentorMarkdown\Example\ProductInterface`](./ProductInterface),
+  `JsonSerializable`
 
 ## Properties
-
 
 ### name
 
@@ -23,11 +19,6 @@ Product name.
 ```php
 private string $name
 ```
-
-
-
-
-
 
 ***
 
@@ -39,11 +30,6 @@ Product price.
 protected float $price
 ```
 
-
-
-
-
-
 ***
 
 ### base
@@ -51,44 +37,37 @@ protected float $price
 Pizza base.
 
 ```php
-protected ?\PhpDocumentorMarkdown\Example\Pizza\Base $base
+protected \PhpDocumentorMarkdown\Example\Pizza\Base|null $base
 ```
 
+Property base description 
 
-
-
-
+- **See:** \PhpDocumentorMarkdown\Example\ManyInterfaces
 
 ***
 
 ## Methods
 
-
 ### __construct
 
-
+Constructor title
 
 ```php
-public __construct(string $name, float $price, \PhpDocumentorMarkdown\Example\Pizza\Base|null $base = null): mixed
+public __construct(string $name = '', float $price = 10.0, \PhpDocumentorMarkdown\Example\Pizza\Base|null $base = null): mixed
 ```
 
+Constructor description 
 
-
-
-
-
-
+- **See:** \PhpDocumentorMarkdown\Example\ManyInterfaces 
+- **See:** https://example.com
 
 **Parameters:**
 
-| Parameter | Type | Description |
-|-----------|------|-------------|
-| `$name` | **string** | Product name. |
-| `$price` | **float** | Product price. |
-| `$base` | **\PhpDocumentorMarkdown\Example\Pizza\Base&#124;null** | Pizza base. |
-
-
-
+| Parameter | Type                                                | Description    |
+|-----------|-----------------------------------------------------|----------------|
+| `$name`   | **string**                                          | Product name.  |
+| `$price`  | **float**                                           | Product price. |
+| `$base`   | **\PhpDocumentorMarkdown\Example\Pizza\Base\|null** | Pizza's base.  |
 
 ***
 
@@ -100,19 +79,9 @@ Get the name of the product.
 public getName(): string
 ```
 
-
-
-
-
-
-
-
-
 **Return Value:**
 
 The name of the product.
-
-
 
 ***
 
@@ -124,61 +93,27 @@ Get the price of the product.
 public getPrice(): float
 ```
 
-
-
-
-
-
-
-
-
-
-
 ***
 
 ### jsonSerialize
-
-
 
 ```php
 public jsonSerialize(): mixed
 ```
 
-
-
-
-
-
-
-
-
-
-
 ***
 
+### toArray
 
-## Inherited methods
-
-
-### isReviewed
-
-Whether the object has been reviewed.
+Get the instance as an array.
 
 ```php
-public isReviewed(): bool
+public toArray(): array
 ```
 
-
-
-
-
-
-
-
-
-
-
 ***
+
+## Inherited methods
 
 ### getTaxRate
 
@@ -188,18 +123,14 @@ Get the tax rate for the product.
 public getTaxRate(): float
 ```
 
-
-
-
-
-
-
-
-
-
-
 ***
 
+### isReviewed
+
+Whether the object has been reviewed.
+
+```php
+public isReviewed(): bool
+```
 
 ***
-> Automatically generated from source code comments on 2022-04-24 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)

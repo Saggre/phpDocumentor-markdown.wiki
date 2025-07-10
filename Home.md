@@ -1,53 +1,46 @@
-
-***
-
 # Pizza Place (Example documentation)
-
-
 
 This is an automatically generated documentation for **Pizza Place (Example documentation)**.
 
-
 ## Namespaces
-
 
 ### \PhpDocumentorMarkdown\Example
 
 #### Classes
 
-| Class | Description |
-|-------|-------------|
-| [`AbstractProduct`](./classes/PhpDocumentorMarkdown/Example/AbstractProduct.md) | Base class for all products.|
-| [`Pizza`](./classes/PhpDocumentorMarkdown/Example/Pizza.md) | A pizza.|
-
+| Class                                                                        | Description                  |
+|------------------------------------------------------------------------------|------------------------------|
+| [`AbstractProduct`](./classes/PhpDocumentorMarkdown/Example/AbstractProduct) | Base class for all products. |
+| [`Pizza`](./classes/PhpDocumentorMarkdown/Example/Pizza)                     | A pizza \| pie's.            |
 
 #### Traits
 
-| Trait | Description |
-|-------|-------------|
-| [`ReviewableTrait`](./classes/PhpDocumentorMarkdown/Example/ReviewableTrait.md) | A trait for reviewable objects.|
-
-
+| Trait                                                                        | Description                     |
+|------------------------------------------------------------------------------|---------------------------------|
+| [`ReviewableTrait`](./classes/PhpDocumentorMarkdown/Example/ReviewableTrait) | A trait for reviewable objects. |
 
 #### Interfaces
 
-| Interface | Description |
-|-----------|-------------|
-| [`ProductInterface`](./classes/PhpDocumentorMarkdown/Example/ProductInterface.md) | Interface for a product.|
-
-
+| Interface                                                                      | Description              |
+|--------------------------------------------------------------------------------|--------------------------|
+| [`Arrayable`](./classes/PhpDocumentorMarkdown/Example/Arrayable)               |                          |
+| [`ManyInterfaces`](./classes/PhpDocumentorMarkdown/Example/ManyInterfaces)     | A ManyInterfaces         |
+| [`ProductInterface`](./classes/PhpDocumentorMarkdown/Example/ProductInterface) | Interface for a product. |
 
 ### \PhpDocumentorMarkdown\Example\Pizza
 
 #### Classes
 
-| Class | Description |
-|-------|-------------|
-| [`Base`](./classes/PhpDocumentorMarkdown/Example/Pizza/Base.md) | Represents a pizza base.|
-| [`Sauce`](./classes/PhpDocumentorMarkdown/Example/Pizza/Sauce.md) | Pizza sauce class.|
+| Class                                                          | Description              |
+|----------------------------------------------------------------|--------------------------|
+| [`Base`](./classes/PhpDocumentorMarkdown/Example/Pizza/Base)   | Represents a pizza base. |
+| [`Sauce`](./classes/PhpDocumentorMarkdown/Example/Pizza/Sauce) | Pizza sauce class.       |
 
+### \PhpDocumentorMarkdown\Functions
 
+#### Functions
 
-
-***
-> Automatically generated from source code comments on 2022-04-24 using [phpDocumentor](http://www.phpdoc.org/) and [saggre/phpdocumentor-markdown](https://github.com/Saggre/phpDocumentor-markdown)
+| Function                                                                 | Description                                      |
+|--------------------------------------------------------------------------|--------------------------------------------------|
+| [`mockFunctionWithParameters()`](./functions/mockFunctionWithParameters) | Mock function to demonstrate parameter handling. |
+| [`getDatabaseConfig()`](./functions/getDatabaseConfig)                   | Get database configuration.                      |
